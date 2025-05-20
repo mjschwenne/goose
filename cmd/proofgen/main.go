@@ -29,7 +29,7 @@ func main() {
 	flag.Parse()
 	if configDir == "" {
 		flag.Usage()
-		panic("bad")
+		panic("\nconfigdir flag is required.")
 	}
 
 	util.Translate(proofgen.Package, flag.Args(), outRootDir, modDir, configDir)
